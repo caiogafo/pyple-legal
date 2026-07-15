@@ -1,0 +1,726 @@
+                     POLÍTICA DE PRIVACIDADE
+                                    PYPLE
+
+
+                                         Última atualização: 12 de julho de 2026
+1. APRESENTAÇÃO
+A presente Política de Privacidade descreve como a PYPLE TECNOLOGIA
+LTDA, inscrita no CNPJ sob nº 62.195.051/0001-73, doravante denominada
+“PYPLE”, “Plataforma”, “Aplicativo” ou “Nós”, realiza o tratamento de dados
+pessoais dos usuários que acessam, utilizam, se cadastram ou interagem com o
+aplicativo PYPLE, website, sistemas, canais de atendimento e demais ambientes
+relacionados à operação da Plataforma.
+
+A PYPLE é uma plataforma digital multissetorial destinada a conectar clientes
+finais, prestadores de serviços, profissionais autônomos, profissionais liberais,
+empresas, lojas, fornecedores e parceiros comerciais em diferentes segmentos,
+incluindo, entre outros, construção, reformas, manutenção, indústria, agro,
+serviços domésticos, saúde, estética, beleza, alimentação, eventos, transporte,
+tecnologia, consultoria, educação, segurança, serviços financeiros, serviços
+imobiliários e demais categorias disponibilizadas no Aplicativo.
+
+Por meio da Plataforma, poderão ser disponibilizadas funcionalidades de busca
+por profissionais e empresas, solicitação de orçamentos, contratação ou
+intermediação de serviços, aquisição ou orçamento de produtos, comunicação
+entre usuários, avaliações, suporte, pagamentos, repasses, comissões, verificação
+de identidade, análise documental, geolocalização e demais recursos
+relacionados à operação da PYPLE.
+Esta Política foi elaborada em conformidade com a Lei nº 13.709/2018, Lei Geral
+de Proteção de Dados Pessoais, com a Lei nº 12.965/2014, Marco Civil da Internet,
+com a Lei nº 8.078/1990, Código de Defesa do Consumidor, com o Decreto nº
+7.962/2013, quando aplicável às contratações eletrônicas, e com as exigências de
+transparência, privacidade e segurança adotadas por plataformas de distribuição
+de aplicativos, incluindo Apple App Store e Google Play.
+
+Considerando que a Plataforma poderá envolver atendimentos presenciais em
+residências, imóveis, obras, empresas, estabelecimentos comerciais,
+propriedades rurais, eventos, clínicas, escritórios, veículos ou outros locais
+indicados pelos usuários, a PYPLE poderá adotar mecanismos reforçados de
+cadastro, identificação, verificação documental, análise de certidões,
+geolocalização, chat, pagamento, biometria e reconhecimento facial, com a
+finalidade de aumentar a segurança, a rastreabilidade e a confiança nas
+interações realizadas por meio do Aplicativo.
+Ao acessar, baixar, instalar, cadastrar-se ou utilizar a PYPLE, o usuário declara
+estar ciente desta Política de Privacidade, sem prejuízo de outros documentos
+aplicáveis, tais como Termos de Uso, Termos de Adesão, Políticas de Pagamento,
+Políticas de Cancelamento, Política de Cookies e demais regras específicas
+eventualmente disponibilizadas pela Plataforma.
+2. A QUEM ESTA POLÍTICA SE APLICA
+Esta Política aplica-se a:
+
+a) clientes finais, tomadores de serviços, consumidores ou contratantes que
+utilizem a Plataforma para buscar profissionais, solicitar orçamentos, contratar
+serviços, adquirir ou consultar produtos, avaliar atendimentos ou interagir com
+prestadores, empresas, lojas e parceiros;
+
+b) prestadores de serviços, profissionais autônomos, profissionais liberais,
+técnicos, trabalhadores especializados, empresas e demais pessoas físicas ou
+jurídicas cadastradas para ofertar serviços ou produtos por meio da PYPLE;
+
+c) lojas, fornecedores, parceiros comerciais, representantes, sócios,
+colaboradores, prepostos e responsáveis legais de empresas ou estabelecimentos
+cadastrados na Plataforma;
+
+d) visitantes, leads, interessados, usuários não cadastrados, participantes de
+campanhas e pessoas que entrem em contato com a PYPLE por formulários,
+WhatsApp, redes sociais, e-mail ou outros canais vinculados à Plataforma;
+
+e) terceiros cujos dados sejam eventualmente inseridos na Plataforma por
+usuários, como familiares, crianças ou adolescentes sob responsabilidade de
+contratantes, idosos, pacientes, responsáveis por recebimento, representantes,
+contatos técnicos, funcionários, clientes, acompanhantes, participantes de
+eventos ou pessoas indicadas para acompanhamento de determinado serviço.
+3. DEFINIÇÕES
+Para fins desta Política:
+
+a) dado pessoal é qualquer informação relacionada a pessoa natural identificada
+ou identificável, como nome, CPF, telefone, e-mail, imagem, localização, dados
+de pagamento, dados de navegação, dados de dispositivo ou outras informações
+capazes de identificar uma pessoa;
+
+b) dado pessoal sensível é o dado definido pelo artigo 5º, inciso II, da LGPD,
+incluindo dado referente à saúde, dado biométrico vinculado a pessoa natural e
+demais informações assim classificadas pela legislação;
+
+c) dado biométrico é o dado resultante de tratamento técnico específico relativo
+a características físicas, fisiológicas ou comportamentais, incluindo
+reconhecimento facial, validação por selfie, prova de vida, comparação facial e
+outros mecanismos de autenticação;
+d) tratamento é qualquer operação realizada com dados pessoais, incluindo
+coleta, acesso, armazenamento, uso, compartilhamento, processamento,
+transmissão, arquivamento e eliminação;
+e) titular é a pessoa natural a quem os dados pessoais se referem;
+
+f) controlador é quem toma as principais decisões sobre o tratamento de dados
+pessoais;
+
+g) operador é quem realiza o tratamento de dados pessoais em nome do
+controlador;
+
+h) encarregado é a pessoa indicada para atuar como canal de comunicação entre
+a PYPLE, os titulares de dados e a Autoridade Nacional de Proteção de Dados.
+4. CONTROLADOR DOS DADOS
+A PYPLE TECNOLOGIA LTDA atua, em regra, como controladora dos dados
+pessoais tratados no âmbito da Plataforma, pois define as principais finalidades
+e meios de tratamento necessários à operação do Aplicativo.
+Prestadores de serviços, profissionais liberais, empresas, lojas parceiras,
+gateways de pagamento, instituições financeiras, empresas de tecnologia,
+fornecedores de hospedagem, ferramentas de comunicação, fornecedores de
+validação documental, empresas de verificação biométrica e outros terceiros
+poderão atuar como operadores ou controladores independentes, conforme a
+natureza da operação realizada, os contratos aplicáveis e as finalidades próprias
+de tratamento.
+
+Quando o usuário interagir com terceiros por meio de links, integrações, meios
+de pagamento, plataformas externas ou ambientes não controlados
+integralmente pela PYPLE, o tratamento de dados poderá ser regido também
+pelas políticas de privacidade desses terceiros.
+5. PRINCÍPIOS OBSERVADOS
+A PYPLE tratará dados pessoais observando os princípios da finalidade,
+adequação, necessidade, transparência, segurança, prevenção, não
+discriminação, responsabilização, prestação de contas, qualidade dos dados e
+livre acesso.
+
+O tratamento será realizado de forma compatível com as finalidades informadas
+nesta Política e limitado ao necessário para o funcionamento da Plataforma,
+segurança dos usuários, prevenção a fraudes, cumprimento de obrigações legais,
+execução de contratos, exercício regular de direitos e melhoria dos serviços
+oferecidos.
+6. DADOS PESSOAIS COLETADOS
+A PYPLE poderá coletar diferentes categorias de dados pessoais, conforme o tipo
+de usuário, a categoria de serviço, a funcionalidade utilizada, as permissões
+concedidas no dispositivo e a forma de interação com a Plataforma.
+6.1. Dados de identificação e cadastro
+Podemos coletar nome completo, CPF, RG, CNH ou outro documento de
+identificação, data de nascimento, e-mail, telefone, foto de perfil, senha,
+credenciais de acesso, preferências de contato, informações de autenticação e,
+quando necessário, local residencial, comercial, profissional, rural, da obra, do
+evento, da entrega ou de atendimento.
+6.2. Dados de clientes finais e tomadores de serviços
+Em relação aos clientes finais, poderemos coletar dados cadastrais, local de
+atendimento, localização aproximada ou precisa, descrição da demanda, fotos,
+vídeos, documentos, referências, medidas, orçamentos, preferências, histórico de
+buscas, solicitações, pedidos, contratações, avaliações, reclamações,
+comunicações, dados de pagamento, reembolsos, cancelamentos e disputas.
+
+Dependendo da categoria de serviço contratada, o usuário poderá inserir
+informações sobre imóvel, residência, empresa, veículo, animal, rotina familiar,
+evento, condição física, saúde, alimentação, necessidade de cuidado, situação
+financeira, demanda jurídica, demanda profissional ou outras informações
+necessárias ao orçamento, atendimento ou execução do serviço.
+6.3. Dados de prestadores, profissionais, empresas e parceiros
+Em relação a prestadores de serviços, profissionais autônomos, profissionais
+liberais, empresas, lojas e parceiros comerciais, poderemos coletar nome
+completo ou razão social, CPF ou CNPJ, documentos de identificação, dados de
+MEI, inscrição municipal ou estadual, registros profissionais, registros em
+conselhos de classe, certificados, qualificações, especialidades, região de
+atendimento, telefone, e-mail, foto, logotipo, portfólio, histórico de serviços,
+avaliações, reputação, dados bancários ou chave Pix, documentos societários,
+documentos de regularidade, certidões de antecedentes, certidões judiciais,
+certidões negativas, dados de validação facial, selfie, prova de vida, biometria e
+comunicações realizadas na Plataforma.
+
+A PYPLE poderá solicitar documentos específicos conforme a categoria do
+profissional ou parceiro, especialmente quando envolver serviços
+regulamentados, atendimento presencial, acesso a residências, contato com
+crianças, idosos, pacientes, animais, patrimônio, valores, informações
+confidenciais ou atividades de maior risco operacional.
+6.4. Dados de produtos, pedidos, entregas e operações comerciais
+Quando houver oferta, consulta, orçamento, compra, entrega, retirada, troca ou
+cancelamento de produtos, a PYPLE poderá tratar informações sobre produtos,
+estoque, preços, condições comerciais, pedidos, entregas, pontos de retirada,
+notas, comprovantes, reclamações, garantias, trocas e demais registros
+necessários à operação.
+6.5. Dados de pagamento, cartão e transações
+Quando houver pagamento, compra, contratação, comissão, repasse ou
+intermediação financeira, poderemos tratar nome do titular do cartão, CPF ou
+CNPJ vinculado ao pagamento, local de cobrança, bandeira, últimos dígitos, data
+de validade quando necessária, token ou identificador seguro do cartão, valor,
+forma e status da transação, histórico de compras, pedidos, serviços, comissões,
+repasses, dados bancários, chave Pix, informações antifraude, dados fiscais,
+comprovantes, reembolsos, cancelamentos, contestações e chargebacks.
+
+A PYPLE poderá armazenar tokens, identificadores de pagamento e informações
+parciais do cartão, como bandeira e últimos dígitos, para facilitar pagamentos
+futuros, cobranças autorizadas, reembolsos, conciliação financeira, suporte,
+prevenção a fraudes e cumprimento de obrigações legais.
+
+Sempre que possível, a PYPLE utilizará gateways, subadquirentes, instituições
+de pagamento, bancos, carteiras digitais ou empresas especializadas para
+processamento e armazenamento seguro de dados de pagamento.
+
+O código de segurança do cartão, quando solicitado, será utilizado apenas para
+autorização da transação, não devendo ser armazenado após a conclusão do
+processamento, salvo hipótese permitida pela legislação aplicável e pelas normas
+de segurança do setor de pagamentos.
+6.6. Dados de localização
+A PYPLE poderá coletar localização aproximada ou precisa, conforme as
+permissões concedidas pelo usuário, para indicar profissionais, prestadores,
+empresas ou lojas próximas, calcular distância, frete, deslocamento, raio de
+atendimento, tempo estimado, confirmar região de atuação, permitir recursos de
+mapa, rota, check-in, início ou conclusão de atendimento, prevenir fraudes,
+solucionar disputas e reforçar a segurança do tomador de serviços.
+
+O usuário poderá gerenciar permissões de localização nas configurações do
+dispositivo, ciente de que a desativação poderá limitar ou impedir determinadas
+funcionalidades.
+6.7. Chat, comunicações e atendimento
+A PYPLE poderá coletar e armazenar mensagens trocadas por chat interno,
+arquivos, imagens, vídeos, áudios, documentos, registros de atendimento,
+protocolos, e-mails, mensagens via WhatsApp ou outros canais, gravações ou
+registros de chamadas quando houver aviso prévio e fundamento legal
+adequado, além de conteúdos relacionados a reclamações, denúncias, suporte,
+cancelamentos, reembolsos, contestações e disputas.
+Essas informações poderão ser utilizadas para viabilizar a comunicação entre
+usuários, registrar negociações, prestar suporte, solucionar conflitos, moderar
+condutas, prevenir fraudes, apurar violações dos Termos de Uso e exercer
+direitos.
+6.8. Dados técnicos, de dispositivo e navegação
+Podemos coletar automaticamente IP de acesso, data e hora, identificadores de
+dispositivo, modelo do aparelho, sistema operacional, versão do aplicativo,
+navegador, idioma, provedor de internet, dados de diagnóstico, registros de erro,
+telas acessadas, botões utilizados, buscas realizadas, tempo de navegação,
+identificadores de publicidade, cookies, SDKs, pixels e tecnologias semelhantes.
+Esses dados poderão ser usados para segurança, prevenção a fraudes, melhoria
+da Plataforma, correção de erros, estatísticas, análise de desempenho,
+personalização, marketing, cumprimento legal e manutenção da integridade dos
+serviços.
+6.9. Avaliações, comentários e conteúdo gerado pelo usuário
+A PYPLE poderá coletar, armazenar e exibir avaliações, comentários, fotos,
+denúncias, reclamações, respostas, registros de moderação e histórico de
+reputação, conforme a funcionalidade utilizada e as regras dos Termos de Uso.
+O usuário deve evitar inserir informações excessivas, sensíveis, ilícitas, ofensivas,
+discriminatórias ou pertencentes a terceiros sem autorização ou base legal
+adequada.
+6.10. Dados sensíveis, biometria, certidões e informações delicadas
+A PYPLE poderá tratar dados biométricos, reconhecimento facial, validação por
+selfie, prova de vida, comparação entre imagem facial e documento oficial,
+certidões de antecedentes, certidões judiciais, certidões negativas e documentos
+de verificação, especialmente para validar identidade, prevenir perfis falsos,
+impedir uso indevido de documentos, aumentar a segurança do tomador de
+serviços, prevenir fraudes, autenticar acessos sensíveis, homologar profissionais
+e proteger usuários em atendimentos presenciais.
+Em razão da diversidade de categorias disponíveis na Plataforma, determinados
+usuários poderão inserir informações relacionadas a saúde, cuidado de crianças,
+idosos ou pacientes, animais, alimentação, condicionamento físico, patrimônio,
+imóveis, veículos, dados financeiros, demandas jurídicas, demandas
+profissionais ou outras informações de natureza sensível, confidencial ou
+delicada.
+Esses dados serão tratados apenas na medida necessária para a finalidade
+informada ou para funcionamento da respectiva funcionalidade, com cautela
+reforçada, acesso restrito e medidas de segurança compatíveis com sua natureza.
+As certidões e documentos de verificação não serão utilizados para finalidade
+discriminatória, abusiva, ilícita ou incompatível com as finalidades informadas
+nesta Política.
+6.11. Crianças e adolescentes
+A Plataforma não é destinada ao uso direto por menores de 18 anos, salvo se
+houver autorização, supervisão e responsabilidade dos pais ou responsáveis
+legais.
+
+Em determinadas categorias, como babás, professores particulares, profissionais
+de saúde, profissionais de esporte, recreação, eventos infantis ou cuidados
+específicos, dados de crianças e adolescentes poderão ser inseridos por seus pais,
+responsáveis legais ou pessoas legitimadas, exclusivamente para solicitação,
+orçamento, contratação, atendimento, suporte, segurança ou cumprimento de
+obrigação legal.
+Caso seja identificado tratamento indevido de dados de crianças ou adolescentes
+sem base legal adequada, a PYPLE poderá eliminar os dados, restringir o
+cadastro, suspender o acesso ou solicitar informações adicionais ao responsável
+legal.
+7. COMO OS DADOS SÃO COLETADOS
+Os dados pessoais poderão ser coletados:
+
+a) diretamente do usuário, durante cadastro, preenchimento de formulários,
+envio de documentos, solicitação de orçamento, contratação, compra, avaliação,
+contato com suporte ou uso das funcionalidades;
+
+b) automaticamente, durante o acesso ao aplicativo, website ou sistemas
+relacionados;
+
+c) por meio de permissões concedidas no dispositivo, especialmente para
+localização, câmera, fotos, arquivos, notificações e outros recursos necessários ao
+funcionamento da Plataforma;
+
+d) por meio de terceiros, como gateways de pagamento, ferramentas de
+autenticação, redes sociais, empresas antifraude, fornecedores de validação
+documental, fornecedores de biometria, lojas parceiras, prestadores de serviços e
+fornecedores tecnológicos;
+
+e) por meio de bases públicas, quando necessário para validação cadastral,
+prevenção a fraudes, cumprimento legal, proteção de crédito, verificação de
+regularidade ou exercício regular de direitos;
+f) por meio de cookies, SDKs, pixels, identificadores móveis, analytics,
+notificações push e tecnologias semelhantes.
+8. FINALIDADES DO TRATAMENTO
+A PYPLE poderá tratar dados pessoais para:
+
+a) criar, validar, autenticar, manter, atualizar e proteger contas de usuários;
+
+b) viabilizar busca por profissionais, prestadores, empresas, lojas e parceiros,
+solicitação de orçamentos, envio de propostas, contratação, compra,
+comunicação, avaliação, suporte, pagamentos e demais funcionalidades da
+Plataforma;
+
+c) conectar clientes, tomadores, prestadores, profissionais, empresas, lojas e
+parceiros, compartilhando entre eles apenas os dados necessários à interação,
+contratação, orçamento, entrega, atendimento, pagamento ou suporte;
+
+d) reforçar a segurança dos tomadores de serviços, especialmente em
+atendimentos presenciais em residências, imóveis, empresas, obras,
+propriedades rurais, eventos, veículos, clínicas, escritórios ou outros locais
+indicados;
+
+e) processar pagamentos, armazenar meios de pagamento autorizados,
+confirmar transações, calcular comissões, realizar repasses, emitir comprovantes,
+administrar cobranças, reembolsos, cancelamentos e chargebacks;
+
+f) verificar identidade, qualificação, regularidade, reputação, capacidade
+operacional, histórico de atendimento e critérios de homologação de
+profissionais, empresas, lojas e parceiros;
+
+g) prestar atendimento, suporte, mediação de conflitos, resposta a dúvidas,
+reclamações, solicitações, denúncias e disputas;
+
+h) prevenir fraudes, acessos indevidos, perfis falsos, golpes, pagamentos
+suspeitos, condutas abusivas, ilícitas ou incompatíveis com os Termos de Uso;
+
+i) cumprir obrigações legais, regulatórias, fiscais, contábeis, judiciais,
+administrativas ou determinações de autoridades competentes;
+j) exercer direitos da PYPLE, dos usuários, prestadores, empresas, lojas ou
+terceiros, inclusive em processos judiciais, administrativos, arbitrais, reclamações
+de consumo, auditorias, cobranças e investigações internas;
+k) melhorar, personalizar e desenvolver a Plataforma, corrigir erros, analisar
+desempenho, gerar estatísticas e aprimorar a experiência dos usuários;
+
+l) enviar comunicações operacionais, transacionais, legais, de segurança,
+informativas ou promocionais, respeitadas as opções de descadastramento
+aplicáveis;
+m) cumprir exigências de transparência, privacidade, segurança, exclusão de
+conta e declarações de coleta de dados exigidas por plataformas de distribuição
+de aplicativos.
+9. BASES LEGAIS UTILIZADAS
+O tratamento de dados pessoais realizado pela PYPLE observará as bases legais
+previstas na Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais,
+especialmente em seus artigos 7º, 8º, 10 e 11, sem prejuízo da aplicação da Lei nº
+12.965/2014, Marco Civil da Internet, da Lei nº 8.078/1990, Código de Defesa do
+Consumidor, do Decreto nº 7.962/2013, que regulamenta a contratação no
+comércio eletrônico, e de outras normas legais ou regulatórias aplicáveis à
+operação.
+
+Para dados pessoais comuns, a PYPLE poderá utilizar, conforme a finalidade
+específica:
+a) consentimento do titular, nos termos do artigo 7º, inciso I, e artigo 8º da LGPD,
+quando houver autorização livre, informada e inequívoca para finalidade
+determinada;
+b) cumprimento de obrigação legal ou regulatória, nos termos do artigo 7º, inciso
+II, da LGPD;
+c) execução de contrato ou de procedimentos preliminares relacionados a
+contrato, nos termos do artigo 7º, inciso V, da LGPD;
+
+d) exercício regular de direitos, nos termos do artigo 7º, inciso VI, da LGPD,
+inclusive em contratos, processos judiciais, administrativos, arbitrais,
+reclamações de consumo, cobranças, auditorias, chargebacks e disputas entre
+usuários;
+e) proteção da vida ou da incolumidade física do titular ou de terceiro, nos termos
+do artigo 7º, inciso VII, da LGPD, especialmente em situações relacionadas à
+segurança de usuários em atendimentos presenciais;
+f) legítimo interesse da PYPLE ou de terceiros, nos termos do artigo 7º, inciso IX,
+e artigo 10 da LGPD, para prevenção a fraudes, segurança da operação, proteção
+do tomador de serviços, moderação de conteúdo, melhoria da Plataforma, análise
+de reputação, prevenção de abusos, comunicação operacional e preservação da
+confiança nas relações intermediadas pela PYPLE;
+g) proteção do crédito, nos termos do artigo 7º, inciso X, da LGPD, quando
+aplicável a operações de pagamento, cobrança, inadimplência, análise de risco,
+contestação de transações, chargeback, recuperação de valores e repasses.
+Para dados pessoais sensíveis, inclusive biometria e reconhecimento facial, a
+PYPLE observará o artigo 11 da LGPD, especialmente nas hipóteses de:
+a) consentimento específico e destacado do titular, nos termos do artigo 11, inciso
+I, da LGPD;
+b) cumprimento de obrigação legal ou regulatória, nos termos do artigo 11, inciso
+II, alínea “a”, da LGPD;
+
+c) exercício regular de direitos, nos termos do artigo 11, inciso II, alínea “d”, da
+LGPD;
+
+d) proteção da vida ou da incolumidade física do titular ou de terceiro, nos
+termos do artigo 11, inciso II, alínea “e”, da LGPD;
+
+e) prevenção à fraude e segurança do titular nos processos de identificação e
+autenticação de cadastro em sistemas eletrônicos, nos termos do artigo 11, inciso
+II, alínea “g”, da LGPD.
+
+O tratamento de certidões, documentos de verificação, dados de pagamento,
+geolocalização, chat, comunicações, transações, informações financeiras, dados
+sobre saúde, menores, imóveis, veículos, animais, rotina familiar, patrimônio,
+demandas jurídicas, demandas profissionais ou outras informações delicadas
+poderá se fundamentar, conforme o caso, nas bases legais acima indicadas,
+especialmente execução de contrato, cumprimento de obrigação legal, exercício
+regular de direitos, legítimo interesse, proteção do crédito, segurança do titular,
+proteção da vida ou incolumidade física e prevenção a fraudes.
+A PYPLE também observará o Marco Civil da Internet, especialmente quanto à
+proteção da privacidade, dos dados pessoais, do sigilo das comunicações
+privadas e da guarda de registros de acesso, nos termos de seus artigos 7º, 10 e
+15.
+
+Nas relações em que houver incidência da legislação consumerista, a PYPLE
+observará o Código de Defesa do Consumidor, especialmente o direito à
+informação adequada e clara, previsto no artigo 6º, inciso III, bem como a
+necessidade de conhecimento prévio dos termos aplicáveis à contratação, nos
+termos do artigo 46.
+
+Quando houver contratação eletrônica, aquisição de produtos, contratação de
+serviços, pagamento dentro do aplicativo, intermediação comercial ou oferta
+realizada por meio digital, a PYPLE também poderá observar o Decreto nº
+7.962/2013, especialmente quanto à disponibilização de informações claras sobre
+a contratação, atendimento facilitado, meios de pagamento, cancelamento e
+exercício de direitos pelo consumidor.
+10. COMPARTILHAMENTO DE DADOS
+A PYPLE poderá compartilhar dados pessoais quando necessário ao
+funcionamento da Plataforma, ao cumprimento de obrigações legais, à proteção
+de direitos, à segurança dos usuários ou à prestação dos serviços.
+O compartilhamento poderá ocorrer com:
+
+a) clientes, tomadores, prestadores, profissionais, empresas, lojas e parceiros, na
+medida necessária para viabilizar orçamentos, contratações, entregas,
+atendimentos, pagamentos, avaliações, suporte e resolução de disputas;
+
+b) fornecedores tecnológicos, operadores e prestadores de apoio, como empresas
+de hospedagem, armazenamento em nuvem, processamento de pagamento,
+autenticação, validação facial, biometria, verificação documental, envio de e-
+mails, notificações, suporte, analytics, monitoramento, segurança, antifraude,
+marketing e manutenção da Plataforma;
+c) gateways de pagamento, instituições financeiras, subadquirentes, carteiras
+digitais, bancos e empresas antifraude, quando houver pagamento, comissão,
+repasse, contestação, reembolso ou cobrança;
+d) autoridades judiciais, policiais, administrativas, regulatórias, fiscais, órgãos de
+defesa do consumidor ou demais entidades competentes, quando houver
+obrigação legal, ordem judicial, requisição válida ou necessidade de proteção de
+direitos;
+e) advogados, contadores, auditores, consultores, seguradoras e demais
+assessores profissionais, quando necessário para cumprimento legal, defesa de
+direitos, auditorias, prevenção de riscos e gestão da operação;
+f) partes envolvidas em reorganização societária, fusão, aquisição, venda de
+ativos, investimento, cessão, incorporação ou operação semelhante, observadas
+medidas de confidencialidade e segurança.
+A PYPLE poderá exibir ao cliente final informações de prestadores, profissionais,
+empresas, lojas e parceiros, como nome, foto, região de atendimento, área de
+atuação, especialidades, avaliações, comentários, quantidade de atendimentos,
+tempo de cadastro, selo de verificação, status de documentação verificada,
+portfólio, certificações, registros profissionais e dados necessários à tomada de
+decisão.
+
+A PYPLE não exibirá publicamente documentos pessoais, certidões completas,
+dados biométricos, dados bancários, dados completos de pagamento ou
+informações sensíveis não necessárias à decisão do tomador.
+
+A exibição de selos, indicadores ou sinais de verificação não representa garantia
+absoluta de idoneidade, qualidade, disponibilidade, pontualidade, capacidade
+técnica, habilitação profissional, regularidade permanente ou resultado do
+serviço, mas indica que determinados critérios internos foram cumpridos
+conforme os parâmetros adotados pela Plataforma.
+11. COOKIES, SDKs, PIXELS E TECNOLOGIAS SEMELHANTES
+A PYPLE poderá utilizar cookies, SDKs, pixels, identificadores de dispositivo,
+armazenamento local, tags, analytics, tecnologias de publicidade e recursos
+semelhantes para manter o usuário conectado, autenticar acessos, lembrar
+preferências, medir desempenho, entender o uso da Plataforma, corrigir erros,
+aprimorar funcionalidades, prevenir fraudes, personalizar conteúdo, mensurar
+campanhas, realizar publicidade quando aplicável e cumprir exigências de
+segurança e funcionamento técnico.
+
+O usuário poderá gerenciar cookies e permissões nas configurações do
+navegador, do dispositivo ou do próprio aplicativo, quando a funcionalidade
+estiver disponível. A desativação de determinadas tecnologias poderá
+comprometer o funcionamento integral da Plataforma.
+12. COMUNICAÇÕES E NOTIFICAÇÕES
+A PYPLE poderá enviar notificações push, e-mails, SMS, mensagens via
+WhatsApp, comunicações dentro do aplicativo e outros avisos relacionados à
+operação.
+
+As comunicações poderão ser operacionais, transacionais, informativas, legais,
+de segurança ou promocionais.
+
+O usuário poderá gerenciar permissões de notificações no aplicativo, no
+dispositivo ou pelos mecanismos de descadastramento disponibilizados,
+observando que algumas comunicações operacionais são essenciais para a
+prestação dos serviços.
+13. ANÁLISE AUTOMATIZADA, RANQUEAMENTO E HOMOLOGAÇÃO
+A PYPLE poderá utilizar critérios automatizados, análise humana ou
+combinação de ambos para ranquear profissionais, recomendar empresas ou
+lojas, sugerir prestadores, avaliar riscos, prevenir fraudes, verificar documentos,
+autenticar identidade, moderar conteúdo, priorizar resultados, gerar selos de
+verificação, suspender contas ou limitar funcionalidades.
+
+Esses critérios poderão considerar localização, disponibilidade, avaliações,
+histórico de atendimento, documentação apresentada, informações de
+segurança, comportamento de uso, reclamações, denúncias, regularidade
+cadastral, transações, chargebacks, tentativas de fraude, categoria profissional,
+registros obrigatórios e outros elementos pertinentes à operação.
+
+Quando uma decisão produzir efeitos relevantes sobre o titular, ele poderá
+solicitar informações, revisão ou esclarecimentos pelos canais indicados nesta
+Política, observados os segredos comercial e industrial, a segurança da
+Plataforma e os limites legais aplicáveis.
+14. TRANSFERÊNCIA INTERNACIONAL DE DADOS
+A PYPLE poderá utilizar fornecedores de tecnologia, hospedagem em nuvem,
+processamento, analytics, comunicação, segurança, pagamento, biometria,
+validação documental ou suporte localizados no Brasil ou no exterior.
+Quando houver transferência internacional de dados pessoais, a PYPLE adotará
+medidas razoáveis para assegurar proteção compatível com a legislação
+aplicável, incluindo contratos, cláusulas de proteção de dados, avaliação de
+fornecedores e outras salvaguardas adequadas.
+15. ARMAZENAMENTO E RETENÇÃO
+Os dados pessoais serão armazenados pelo tempo necessário ao cumprimento
+das finalidades descritas nesta Política, ao cumprimento de obrigações legais ou
+regulatórias, ao exercício regular de direitos, à prevenção a fraudes, à solução de
+disputas e à manutenção da segurança da Plataforma.
+A PYPLE poderá manter:
+
+a) dados cadastrais enquanto a conta estiver ativa;
+
+b) dados de transações, pagamentos, comissões, repasses, reembolsos e
+obrigações fiscais pelo prazo necessário ao cumprimento de obrigações legais,
+contratuais, contábeis e regulatórias;
+
+c) registros de acesso a aplicações de internet pelo prazo legal aplicável;
+
+d) dados relacionados a disputas, reclamações, cobranças, fraudes, investigações,
+processos e auditorias enquanto necessários ao exercício regular de direitos;
+
+e) documentos, certidões, validação cadastral, reconhecimento facial e biometria
+pelo tempo necessário à verificação de identidade, segurança da Plataforma,
+homologação de usuários, prevenção a fraudes, solução de disputas e exercício
+regular de direitos;
+
+f) chats, mensagens, arquivos e comunicações enquanto necessários para
+funcionamento da Plataforma, suporte, auditoria, segurança, resolução de
+conflitos, cumprimento legal e defesa de direitos;
+
+g) dados anonimizados ou agregados por prazo indeterminado, desde que não
+permitam a identificação do titular.
+Após o término do tratamento, os dados poderão ser eliminados, anonimizados
+ou conservados nas hipóteses permitidas pela legislação aplicável.
+16. EXCLUSÃO DE CONTA E DADOS
+O usuário poderá solicitar a exclusão de sua conta e de seus dados pessoais por
+meio de funcionalidade disponibilizada dentro do aplicativo e pelos canais de
+privacidade indicados nesta Política.
+Após a solicitação, a PYPLE adotará as providências cabíveis para excluir ou
+anonimizar os dados pessoais, ressalvadas as hipóteses em que a conservação
+seja necessária para cumprimento de obrigação legal ou regulatória, exercício
+regular de direitos, cumprimento de contrato, prevenção a fraudes, segurança da
+Plataforma, atendimento de ordem judicial, preservação de registros
+obrigatórios, resolução de disputas, chargebacks, reembolsos, cobranças,
+repasses, auditorias ou comprovação de transações realizadas.
+
+A exclusão da conta poderá impedir o uso de funcionalidades da Plataforma e
+não cancela automaticamente obrigações financeiras, contratuais, fiscais ou legais
+pendentes.
+
+A desativação temporária, suspensão de acesso ou bloqueio de conta não se
+confunde com exclusão definitiva da conta e dos dados pessoais.
+17. SEGURANÇA DA INFORMAÇÃO
+A PYPLE adota medidas técnicas, administrativas e organizacionais razoáveis
+para proteger dados pessoais contra acessos não autorizados, perda, destruição,
+alteração, comunicação, difusão ou qualquer forma de tratamento inadequado
+ou ilícito.
+
+As medidas poderão incluir controle de acesso, autenticação, criptografia ou
+técnicas equivalentes, tokenização de meios de pagamento, monitoramento de
+segurança, registros de acesso, segregação de ambientes, backups, políticas
+internas, avaliação de fornecedores, medidas antifraude, limitação de acesso
+interno a documentos, certidões, dados biométricos, dados financeiros e
+informações sensíveis, além de mecanismos de prevenção, detecção e resposta a
+incidentes.
+
+Nenhum sistema digital é absolutamente imune a incidentes. Caso ocorra
+incidente de segurança que possa gerar risco ou dano relevante aos titulares, a
+PYPLE adotará as medidas cabíveis, incluindo avaliação do incidente, mitigação
+de impactos, comunicação aos titulares e à autoridade competente, quando
+exigido pela legislação.
+18. DIREITOS DOS TITULARES
+Nos termos da legislação aplicável, o titular poderá solicitar:
+
+a) confirmação da existência de tratamento;
+b) acesso aos dados pessoais;
+
+c) correção de dados incompletos, inexatos ou desatualizados;
+
+d) anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou
+tratados em desconformidade com a legislação;
+e) portabilidade dos dados, observada a regulamentação aplicável e os segredos
+comercial e industrial;
+f) eliminação dos dados tratados com base no consentimento, quando cabível;
+
+g) informação sobre compartilhamento de dados;
+
+h) informação sobre a possibilidade de não fornecer consentimento e sobre as
+consequências da negativa;
+
+i) revogação do consentimento;
+j) oposição a tratamento realizado em desconformidade com a legislação;
+
+k) revisão de decisões tomadas unicamente com base em tratamento
+automatizado de dados pessoais que afetem seus interesses, quando aplicável.
+
+As solicitações poderão ser realizadas pelos canais indicados nesta Política. Para
+proteger a segurança dos dados, a PYPLE poderá solicitar informações adicionais
+para confirmar a identidade do solicitante.
+
+O atendimento de determinadas solicitações poderá ser limitado quando houver
+necessidade de conservação de dados para cumprimento de obrigação legal ou
+regulatória, exercício regular de direitos, prevenção a fraudes, segurança da
+Plataforma, cumprimento contratual, proteção de terceiros ou outras hipóteses
+admitidas pela legislação.
+19. CONSENTIMENTO E REVOGAÇÃO
+Quando o tratamento depender de consentimento, a PYPLE buscará obtê-lo de
+forma livre, informada e inequívoca, podendo apresentar avisos destacados para
+funcionalidades que envolvam localização precisa, biometria, reconhecimento
+facial, envio de documentos, certidões, dados de saúde, dados de menores,
+comunicações promocionais e permissões do dispositivo.
+O titular poderá revogar consentimentos anteriormente concedidos, observados
+os meios disponibilizados pela Plataforma e os limites legais aplicáveis.
+
+A recusa ou revogação de consentimento poderá limitar, suspender ou impedir
+o uso de determinadas funcionalidades quando o dado for necessário para a
+respectiva operação, como validação de identidade, atuação como prestador,
+recebimento de valores, cadastro de meio de pagamento, uso de geolocalização,
+segurança da contratação ou cumprimento de exigências de homologação.
+20. MARKETING E PUBLICIDADE
+A PYPLE poderá utilizar dados pessoais para envio de comunicações comerciais,
+campanhas promocionais, ofertas de parceiros, recomendações de serviços,
+materiais informativos e publicidade personalizada.
+O usuário poderá solicitar o descadastramento de comunicações promocionais
+pelos mecanismos disponibilizados nas mensagens, nas configurações da conta
+ou pelos canais de atendimento.
+A exclusão de comunicações promocionais não impede o envio de comunicações
+operacionais, transacionais, legais ou de segurança.
+21. LINKS E SERVIÇOS DE TERCEIROS
+A Plataforma poderá conter links, integrações, SDKs, APIs, meios de pagamento,
+mapas, ferramentas de autenticação, redes sociais, websites, serviços ou
+ambientes de terceiros.
+
+Esta Política não se aplica a ambientes externos controlados por terceiros.
+Recomenda-se que o usuário consulte as respectivas políticas de privacidade e
+termos de uso antes de utilizar tais serviços.
+22. DADOS DE TERCEIROS INSERIDOS POR USUÁRIOS
+Caso o usuário forneça dados pessoais de terceiros à Plataforma, declara possuir
+autorização, base legal ou legitimidade adequada para fazê-lo,
+responsabilizando-se pela veracidade, licitude e pertinência das informações
+fornecidas.
+
+O usuário compromete-se a não inserir dados excessivos, desnecessários, ilícitos,
+discriminatórios, ofensivos ou que violem direitos de terceiros.
+23. ATUALIZAÇÃO DE DADOS
+O usuário é responsável por manter seus dados atualizados, corretos e
+completos.
+A PYPLE poderá solicitar atualização cadastral, documentos complementares ou
+confirmação de informações sempre que necessário para segurança,
+cumprimento contratual, prevenção a fraudes, repasses, atendimento, obrigações
+legais ou manutenção da conta.
+24. LIMITES DAS VERIFICAÇÕES DE SEGURANÇA
+A PYPLE poderá adotar mecanismos de verificação, homologação, análise
+documental, certidões, validação facial, biometria, avaliações e reputação para
+aumentar a segurança e a confiança nas interações realizadas por meio da
+Plataforma.
+Todavia, tais mecanismos não constituem garantia absoluta de idoneidade,
+capacidade técnica, habilitação profissional, regularidade permanente, conduta
+futura, qualidade do serviço, pontualidade, disponibilidade, ausência de risco ou
+resultado específico nas relações entre usuários, prestadores, profissionais,
+empresas, lojas e parceiros.
+As medidas adotadas pela Plataforma representam instrumentos razoáveis de
+diligência, segurança e prevenção, sem afastar a responsabilidade dos próprios
+usuários, prestadores, profissionais, empresas, lojas e parceiros pelas
+informações fornecidas, condutas praticadas, obrigações assumidas, serviços
+prestados ou produtos ofertados.
+25. PROFISSÕES REGULAMENTADAS E RESPONSABILIDADE TÉCNICA
+A PYPLE poderá disponibilizar categorias que envolvam profissões
+regulamentadas, atividades técnicas, serviços de saúde, serviços jurídicos,
+contábeis, financeiros, imobiliários, engenharia, segurança, transporte, educação,
+estética, atividades industriais, agropecuárias e outras áreas sujeitas a normas
+específicas, registros profissionais, licenças, autorizações, certificações ou
+responsabilidade técnica.
+
+A Plataforma poderá solicitar documentos, registros, declarações ou
+comprovações relacionadas à atuação profissional, conforme a categoria
+cadastrada, sem que isso represente garantia absoluta de regularidade,
+habilitação, autorização, qualidade técnica, conduta futura ou resultado
+específico.
+
+O profissional, prestador, empresa, loja ou parceiro permanece responsável pela
+veracidade das informações fornecidas, pela regularidade de sua atuação, pela
+observância das normas aplicáveis à sua atividade, pela obtenção de licenças ou
+autorizações eventualmente necessárias e pela execução dos serviços ou oferta de
+produtos em conformidade com a legislação vigente.
+26. ALTERAÇÕES DESTA POLÍTICA
+Esta Política poderá ser atualizada periodicamente para refletir alterações legais,
+regulatórias, técnicas, operacionais ou comerciais.
+
+Quando houver alteração relevante, a PYPLE poderá comunicar os usuários por
+meio do aplicativo, e-mail, notificação, website ou outro canal disponível.
+
+A versão vigente será sempre aquela disponibilizada nos canais oficiais da
+Plataforma, com indicação da data da última atualização.
+27. CANAL DE CONTATO E ENCARREGADO DE DADOS
+Para dúvidas, solicitações, reclamações ou exercício de direitos relacionados a
+dados pessoais, o titular poderá entrar em contato com a PYPLE pelos seguintes
+canais:
+
+Encarregado pelo tratamento de dados pessoais: FABIO CESAR PEREIRA.
+
+E-mail: atendimento@pyple.com.br.
+
+Canal de atendimento: via e-mail.
+A PYPLE poderá solicitar informações adicionais para confirmar a identidade do
+titular e garantir a segurança do atendimento.
+28. DISPOSIÇÕES FINAIS
+Esta Política de Privacidade integra os documentos jurídicos da PYPLE e deve
+ser interpretada em conjunto com os Termos de Uso, Termos de Adesão, Políticas
+de Pagamento, Políticas de Cancelamento, Política de Cookies e demais regras
+aplicáveis.
+
+Caso alguma disposição desta Política seja considerada inválida, inexequível ou
+incompatível com norma aplicável, as demais disposições permanecerão válidas
+e eficazes.
+
+A utilização da Plataforma pressupõe ciência desta Política, sem prejuízo da
+obtenção de consentimentos específicos quando exigidos pela legislação ou pelas
+funcionalidades utilizadas.
