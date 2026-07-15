@@ -1,0 +1,33 @@
+name: Extract PDF Text
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/extract-text.yml'
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install poppler
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Extract text
+        run: |
+          pdftotext -layout -nopgbrk "politica-de-privacidade.pdf" priv.txt
+          pdftotext -layout -nopgbrk "termos-de-uso.pdf" termos.txt
+          echo "== priv.txt: $(wc -l < priv.txt) linhas, $(wc -c < priv.txt) bytes =="
+          echo "== termos.txt: $(wc -l < termos.txt) linhas, $(wc -c < termos.txt) bytes =="
+
+      - name: Commit text files
+        run: |
+          git config user.email "actions@github.com"
+          git config user.name "GitHub Actions"
+          git add priv.txt termos.txt
+          git commit -m "extract: texto extraido dos PDFs (priv + termos)" || echo "sem mudancas"
+          git push
